@@ -25,14 +25,14 @@ body {
     text-align: center;
 }
 
-/* Sticky Header & Navigation */
+/* Sticky Header & Navigation (slightly transparent) */
 header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(15, 23, 42, 0.92);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(15, 23, 42, 0.78);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
     padding: 0.75rem 0;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
 }
@@ -109,13 +109,14 @@ nav ul li a:hover {
     padding: 30px 0 50px;
 }
 
+/* Main Glass Sections — 70% Opacity */
 .section {
     padding: 40px 32px;
-    background: rgba(15, 23, 42, 0.84);
-    backdrop-filter: blur(12px);
+    background: rgba(15, 23, 42, 0.70);
+    backdrop-filter: blur(4px);
     margin: 24px auto;
     border-radius: 14px;
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.18);
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
     width: 92%;
     max-width: 960px;
@@ -203,17 +204,20 @@ nav ul li a:hover {
     color: #e2e8f0;
 }
 
-/* Frequencies Grid */
+/* Frequencies Flexbox Grid — Automatically Centers Last Row */
 .freq-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 14px;
     margin-top: 20px;
 }
 
 .freq-card {
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(56, 189, 248, 0.28);
+    flex: 1 1 250px;
+    max-width: 290px;
+    background: rgba(15, 23, 42, 0.45);
+    border: 1px solid rgba(56, 189, 248, 0.35);
     border-radius: 10px;
     padding: 14px 16px;
     text-align: center;
@@ -379,10 +383,18 @@ nav ul li a:hover {
     margin-top: 18px;
 }
 
+/* Multiline Address Alignment */
+.address-text {
+    display: inline-block;
+    text-align: center;
+    line-height: 1.45;
+}
+
 footer {
-    background: rgba(15, 23, 42, 0.95);
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-    color: #94a3b8;
+    background: rgba(15, 23, 42, 0.78);
+    backdrop-filter: blur(6px);
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    color: #cbd5e1;
     text-align: center;
     padding: 18px 0;
     font-size: 0.9rem;
